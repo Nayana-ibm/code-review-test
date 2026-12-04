@@ -18,3 +18,7 @@ except:
     pass
 
 api_key = 'sk-abc123xyz789longvalue000111222'
+
+
+def bad_function(data=[]):
+    exec(data[0])
